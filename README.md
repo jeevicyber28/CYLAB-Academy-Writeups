@@ -18,30 +18,23 @@ This repository contains my learning notes, scripts, and writeups.
 
 ## Current Goal
 
-Solve CYLAB Academy CTF challenges every day.
----
+- Solve CYLAB Academy and picoCTF challenges daily (target: 50+ challenges)
+- Strengthen Reverse Engineering, Binary Analysis, and Web Exploitation skills
+- Maintain clean, reproducible technical writeups
 
 ---
 
 # 📊 Challenge Progress
 
-| Category | Solved |
-|----------|--------:|
-| Reverse Engineering | 8 |
-| Cryptography | 0 |
-| Web Exploitation | 0 |
-| Forensics | 0 |
-| Binary Exploitation | 0 |
-| General Skills | 0 |
+| Category | Directory | Solved |
+|----------|-----------|-------:|
+| Reverse Engineering | [Reverse-Engineering](Reverse-Engineering/README.md) | 8 |
+| Cryptography | [Cryptography](Cryptography/README.md) | 0 |
+| Web Exploitation | [Web-Exploitation](Web-Exploitation/README.md) | 0 |
+| Forensics | [Forensics](Forensics/README.md) | 0 |
+| General Skills | [General-Skills](General-Skills/README.md) | 0 |
+| Miscellaneous | [Misc](Misc/README.md) | 0 |
 
 ## 🎯 Total Challenges Solved
 
 **8**
-
----
-
-## Current Goal
-
-- Complete 50+ CYLAB Academy / picoCTF challenges
-- Improve Reverse Engineering skills
-- Build a professional cybersecurity GitHub portfolio
